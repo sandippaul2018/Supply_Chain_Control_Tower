@@ -1,0 +1,16 @@
+{
+  "model_status": "Drift Detected",
+  "current_mae": 923.5,
+  "historical_mae": 101.89,
+  "drift_ratio": 9.06,
+  "drift_magnitude": "CRITICAL",
+  "drift_threshold": 1.5,
+  "last_training_date": "2025-12-12 17:36:47",
+  "training_data_points": 731,
+  "forecast_horizon_days": 30,
+  "model_type": "Prophet",
+  "model_config": {
+    "changepoint_prior_scale": 0.5,
+    "seasonality_mode": "multiplicative"
+  }
+}

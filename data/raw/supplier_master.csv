@@ -1,0 +1,5 @@
+supplier_id,name,location,sku_supported,base_cost,lead_time_days,reliability_score,shipping_method,contract_volume,status
+SUP-POL-001,Pol-Tech Solutions Sp. z o.o.,"Warsaw, Poland","BAT-VUSE-001,BAT-VUSE-002,BAT-VUSE-003",2.45,7,0.92,Ground Freight,50000,FORCE_MAJEURE
+SUP-TUR-002,Anatolian Leaf Corporation,"Istanbul, Turkey","BAT-VUSE-001,BAT-VUSE-002,BAT-VUSE-003,BAT-GLOW-002",2.82,5,0.88,Air Freight,35000,ACTIVE
+SUP-VNM-003,Asia-Pacific Components Ltd.,"Ho Chi Minh City, Vietnam","BAT-VUSE-001,BAT-VUSE-002,BAT-VUSE-003,BAT-GLOW-001,BAT-GLOW-002",1.95,21,0.78,Sea Freight,80000,ACTIVE
+SUP-DEU-004,Deutsche Tobacco Components GmbH,"Hamburg, Germany","BAT-GLOW-001,BAT-GLOW-002",3.1,4,0.95,Ground Freight,25000,ACTIVE

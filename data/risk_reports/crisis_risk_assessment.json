@@ -1,0 +1,67 @@
+{
+  "assessment_date": "2025-12-12",
+  "crisis_severity": "HIGH",
+  "affected_products": [
+    "BAT-VUSE-001"
+  ],
+  "risks": [
+    {
+      "risk_id": "RISK-001",
+      "category": "Supply Chain",
+      "description": "Primary supplier (Poland) force majeure - raw material shortage",
+      "probability": 1.0,
+      "impact": "HIGH",
+      "financial_exposure": 2400000,
+      "mitigation_status": "IN_PROGRESS",
+      "recommended_actions": [
+        "Activate Turkey supplier (Anatolian Leaf) with air freight",
+        "Negotiate emergency pricing with alternative suppliers",
+        "Consider temporary product substitution (Tobacco for Menthol)"
+      ]
+    },
+    {
+      "risk_id": "RISK-002",
+      "category": "Demand",
+      "description": "Unexpected 40% demand surge due to Juul-X competitor recall",
+      "probability": 1.0,
+      "impact": "HIGH",
+      "financial_exposure": 1800000,
+      "mitigation_status": "MONITORING",
+      "recommended_actions": [
+        "Increase production forecast by 35% for next 60 days",
+        "Pre-position safety stock in regional warehouses",
+        "Coordinate with marketing on competitor messaging"
+      ]
+    },
+    {
+      "risk_id": "RISK-003",
+      "category": "Inventory",
+      "description": "Critical stock level - only 3.5 days supply remaining",
+      "probability": 1.0,
+      "impact": "CRITICAL",
+      "financial_exposure": 5200000,
+      "mitigation_status": "URGENT",
+      "recommended_actions": [
+        "Expedite orders from all available suppliers",
+        "Implement customer allocation strategy",
+        "Notify key retail partners of potential shortages"
+      ]
+    },
+    {
+      "risk_id": "RISK-004",
+      "category": "Financial",
+      "description": "Premium pricing from alternative suppliers (15% cost increase)",
+      "probability": 0.85,
+      "impact": "MEDIUM",
+      "financial_exposure": 425000,
+      "mitigation_status": "ACCEPTED",
+      "recommended_actions": [
+        "Negotiate volume discounts with Turkey supplier",
+        "Evaluate pass-through pricing to customers",
+        "Review insurance claim options under supply chain policy"
+      ]
+    }
+  ],
+  "overall_risk_score": 8.7,
+  "executive_summary": "URGENT ACTION REQUIRED: Perfect storm of supply disruption and demand spike requires immediate alternative sourcing. Recommend approving Turkey supplier premium to avoid stockout."
+}

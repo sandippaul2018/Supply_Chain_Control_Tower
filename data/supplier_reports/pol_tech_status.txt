@@ -1,0 +1,44 @@
+
+SUBJECT: URGENT - Force Majeure Declaration & Supply Chain Disruption
+FROM: Krzysztof Nowak, Supply Chain Director, Pol-Tech Solutions Sp. z o.o.
+TO: British American Tobacco - Procurement Team
+DATE: December 07, 2025
+REF: Contract PO-2025-VUSE-UK-001
+
+Dear BAT Procurement Team,
+
+We regret to inform you that Pol-Tech Solutions is declaring FORCE MAJEURE under Section 12.3 of our Master Supply Agreement, effective immediately.
+
+SITUATION OVERVIEW:
+Our primary raw material supplier (nicotine salt crystals from Sigma-Aldrich Poznań) has experienced a catastrophic production line failure due to a chemical reactor malfunction. The facility has been shut down by Polish regulatory authorities (PPIS) pending safety investigation.
+
+IMPACT ON BAT OPERATIONS:
+- SKU Affected: BAT-VUSE-001 (Vuse Alto - Menthol Pods)
+- Expected Outage Duration: 21-25 days (minimum)
+- Current Inventory: Sufficient for 3 days of normal production only
+- Contractual Volume at Risk: 50,000 units/month
+
+ALTERNATIVE SOURCING ATTEMPTS:
+We have explored emergency procurement from:
+1. Hungarian supplier (Teva Pharmaceuticals) - DECLINED due to capacity constraints
+2. German alternatives - Lead time 45+ days (unacceptable)
+3. Spot market purchases - Prohibitively expensive (340% premium)
+
+RECOMMENDED ACTIONS:
+1. Activate secondary supplier agreements (Turkey, Vietnam)
+2. Consider air freight expedite (we can assist with logistics coordination)
+3. Temporary product substitution (Tobacco variant instead of Menthol)
+
+We are working 24/7 to restore supply chain continuity. Daily updates will be provided via our crisis portal: https://crisis.poltech.pl/bat-2025
+
+Apologies for this unprecedented disruption.
+
+Best regards,
+Krzysztof Nowak
+Supply Chain Director
+Pol-Tech Solutions Sp. z o.o.
+Warsaw, Poland
+Tel: +48 22 123 4567
+Email: k.nowak@poltech.pl
+
+LEGAL NOTICE: This communication constitutes formal Force Majeure notification under Polish Contract Law (Kodeks Cywilny, Art. 471).

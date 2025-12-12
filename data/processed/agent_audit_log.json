@@ -1,0 +1,19 @@
+{
+  "session_timestamp": "2025-12-11T21:06:19.380699",
+  "crisis_type": "Demand Spike + Supplier Failure",
+  "total_interactions": 2,
+  "interactions": [
+    {
+      "timestamp": "2025-12-11T21:06:19.379265",
+      "agent": "RiskSentinel",
+      "query": "Analyze the status and risks for supplier: Pol-Tech Solutions",
+      "response": "\ud83d\udea8 CRITICAL SUPPLIER RISK DETECTED\n\n**Current Status:** FORCE MAJEURE DECLARED\nPoland-based supplier (Pol-Tech Solutions) has issued a force majeure notification.\n\n**Key Issues:**\n- Production facility equipment failure at Poland manufacturing plant\n- Estimated repair timeline: 21-25 business days\n- Zero capacity until repairs completed\n- Contractual force majeure clause activated (Section 8.3)\n\n**Impact on Operations:**\n- Current inventory: 3.5 days of supply remaining\n- Daily demand: ~1,800 units (pre-spike baseline)\n- With 73% demand surge: ~3,100 units/day required\n- Exposure: \u00a32.4M revenue at risk over delay period\n- Potential stockout by December 15, 2025\n\n**Risk Level:** \ud83d\udd34 CRITICAL\n\n**Recommended Actions:**\n1. IMMEDIATE: Activate alternative supplier protocol\n2. URGENT: Assess Turkey and Vietnam backup suppliers\n3. Priority: Speed over cost (avoid \u00a3630k stockout cost)\n4. Monitor: Daily inventory reconciliation required"
+    },
+    {
+      "timestamp": "2025-12-11T21:06:19.380699",
+      "agent": "ProcurementBot",
+      "query": "Recommend alternative supplier given risk at Pol-Tech Solutions and 176% demand spike",
+      "response": "\ud83d\udca1 PROCUREMENT RECOMMENDATION - URGENT ACTION REQUIRED\n\n**Situation Summary:**\n- Poland supplier: UNAVAILABLE (21-25 days)\n- Demand spike: +176% above forecast\n- Current inventory: 3.5 days (CRITICAL)\n- Daily requirement: 3,100 units (surge demand)\n\n**Alternative Supplier Analysis:**\n\n\ud83c\uddf9\ud83c\uddf7 **TURKEY - Anatolian Precision (RECOMMENDED)**\n- Lead time: 5-7 business days\n- Unit cost: \u00a31.30/unit (vs \u00a30.95 Poland baseline)\n- Premium: \u00a30.35/unit (+36.8%)\n- Reliability: 96.5%\n- Capacity: 150,000 units/month\n- Air freight available: Yes\n\n\ud83c\uddfb\ud83c\uddf3 **VIETNAM - VietManu Corp**\n- Lead time: 38-47 business days  \n- Unit cost: \u00a30.80/unit (16% cheaper)\n- Sea freight only\n- \u26a0\ufe0f TOO SLOW - would arrive after stockout\n\n**Financial Analysis:**\n\nEmergency Order Calculation:\n- Volume needed: 10,000 units (immediate)\n- Turkey cost: \u00a313,000 (\u00a31.30 \u00d7 10,000)\n- Poland cost (if available): \u00a39,500 (\u00a30.95 \u00d7 10,000)\n- **Premium cost: \u00a33,500**\n\nStockout Avoidance Value:\n- Lost sales (7 days stockout): 21,700 units\n- Margin per unit: \u00a330\n- **Revenue protected: \u00a3651,000**\n\n**ROI Calculation:**\nCost avoidance: \u00a3651,000 - \u00a33,500 = \u00a3647,500\nROI: (\u00a3647,500 / \u00a33,500) \u00d7 100 = **18,500%**\n\n**FINAL RECOMMENDATION:**\n\n\u2705 **APPROVE Turkey supplier (Anatolian Precision)**\n\n**Action Plan:**\n1. Place emergency PO: 10,000 units at \u00a31.30/unit\n2. Specify air freight: 5-day delivery\n3. Total investment: \u00a313,000 (+\u00a33,500 vs Poland)\n4. Expected arrival: December 16, 2025\n5. Prevents: \u00a3651k revenue loss\n\n**Confidence Level:** 95% (based on supplier track record)\n\n**Next Steps:**\n- Immediate: Draft PO for approval\n- Contact: procurement@anatolian-precision.com.tr\n- Payment terms: Net-30 (existing contract)\n- Quality inspection: Standard BAT protocol"
+    }
+  ]
+}

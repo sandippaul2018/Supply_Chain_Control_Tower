@@ -1,0 +1,1465 @@
+Date,Region,Supplier,Type,Sales_Volume,Inventory_Level
+2024-12-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1412,5957
+2024-12-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1838,5902
+2024-12-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1658,5852
+2024-12-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1719,5801
+2024-12-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1515,5755
+2024-12-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1456,5712
+2024-12-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1654,5662
+2024-12-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1556,5615
+2024-12-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1627,5566
+2024-12-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1526,5521
+2024-12-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1565,5474
+2024-12-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1295,5435
+2024-12-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1632,5386
+2024-12-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1423,5343
+2024-12-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1568,5296
+2024-12-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1834,5241
+2024-12-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1664,5191
+2024-12-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1680,5141
+2024-12-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1307,5102
+2024-12-31 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1464,5058
+2025-01-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,999,5028
+2025-01-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1065,4996
+2025-01-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1144,4961
+2025-01-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1005,4931
+2025-01-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1125,4898
+2025-01-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,812,4873
+2025-01-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1005,4843
+2025-01-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,926,4815
+2025-01-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1025,4785
+2025-01-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1156,4750
+2025-01-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1022,4719
+2025-01-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,944,4691
+2025-01-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,872,4665
+2025-01-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1092,4632
+2025-01-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,954,4603
+2025-01-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,960,4575
+2025-01-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1249,4537
+2025-01-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1115,4504
+2025-01-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1117,4470
+2025-01-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,997,4440
+2025-01-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,927,4412
+2025-01-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1112,4379
+2025-01-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,908,4352
+2025-01-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1218,4315
+2025-01-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,997,4285
+2025-01-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1051,4254
+2025-01-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,992,4224
+2025-01-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,939,4196
+2025-01-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,929,4168
+2025-01-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1142,4134
+2025-01-31 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1136,4100
+2025-02-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,932,4072
+2025-02-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1045,4040
+2025-02-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,967,4011
+2025-02-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1082,3979
+2025-02-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,938,3951
+2025-02-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,948,3922
+2025-02-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1202,3886
+2025-02-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,940,3858
+2025-02-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1127,3824
+2025-02-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1005,3794
+2025-02-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,964,3765
+2025-02-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,949,3737
+2025-02-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,955,3708
+2025-02-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,996,3678
+2025-02-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1138,3644
+2025-02-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1082,3612
+2025-02-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,877,3585
+2025-02-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1036,3554
+2025-02-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1109,3521
+2025-02-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,924,3493
+2025-02-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1207,3457
+2025-02-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,951,3428
+2025-02-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,983,3399
+2025-02-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,935,3371
+2025-02-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1082,3338
+2025-02-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1107,3305
+2025-02-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1134,3271
+2025-02-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1262,3233
+2025-03-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1081,3201
+2025-03-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1152,3166
+2025-03-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,976,3137
+2025-03-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1238,3100
+2025-03-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1115,3066
+2025-03-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1317,3027
+2025-03-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1339,2987
+2025-03-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1178,2951
+2025-03-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1347,2911
+2025-03-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1028,2880
+2025-03-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1297,2841
+2025-03-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1263,2803
+2025-03-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1232,2766
+2025-03-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1286,2728
+2025-03-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1076,2696
+2025-03-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1267,2658
+2025-03-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1186,2622
+2025-03-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1105,2589
+2025-03-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1354,2548
+2025-03-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1079,2516
+2025-03-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1426,2473
+2025-03-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1288,2434
+2025-03-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1072,2402
+2025-03-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,997,2372
+2025-03-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1339,2332
+2025-03-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1279,2294
+2025-03-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1160,2259
+2025-03-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1373,2218
+2025-03-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1141,2184
+2025-03-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1257,2146
+2025-03-31 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1209,2110
+2025-04-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1166,2075
+2025-04-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1082,2042
+2025-04-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1245,2005
+2025-04-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1391,1963
+2025-04-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1287,1925
+2025-04-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1148,1890
+2025-04-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1012,1860
+2025-04-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1329,1820
+2025-04-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1298,1781
+2025-04-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1262,1743
+2025-04-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1195,1707
+2025-04-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1116,1674
+2025-04-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1167,1639
+2025-04-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1160,1604
+2025-04-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1227,1567
+2025-04-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1222,1530
+2025-04-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1106,1497
+2025-04-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1252,1460
+2025-04-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1201,1424
+2025-04-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1268,1386
+2025-04-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1054,1354
+2025-04-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1134,1320
+2025-04-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1093,1287
+2025-04-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1162,1252
+2025-04-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1465,1208
+2025-04-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1116,1175
+2025-04-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1367,1134
+2025-04-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1159,1099
+2025-04-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1101,1066
+2025-04-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1091,1033
+2025-05-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1149,999
+2025-05-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1222,962
+2025-05-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1352,922
+2025-05-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1147,887
+2025-05-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1175,852
+2025-05-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1369,811
+2025-05-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1207,775
+2025-05-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1186,739
+2025-05-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1479,695
+2025-05-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1305,656
+2025-05-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1139,621
+2025-05-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1038,590
+2025-05-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1260,553
+2025-05-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1080,520
+2025-05-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1097,487
+2025-05-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1237,450
+2025-05-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1294,411
+2025-05-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1145,377
+2025-05-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1008,347
+2025-05-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1350,306
+2025-05-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1314,267
+2025-05-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1164,232
+2025-05-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1346,191
+2025-05-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1089,159
+2025-05-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1129,125
+2025-05-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1080,93
+2025-05-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1252,55
+2025-05-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1325,15
+2025-05-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1314,5976
+2025-05-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1510,5931
+2025-05-31 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1204,5894
+2025-06-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1410,5852
+2025-06-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1323,5812
+2025-06-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1692,5762
+2025-06-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1501,5717
+2025-06-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1726,5665
+2025-06-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1789,5611
+2025-06-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1740,5559
+2025-06-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1460,5515
+2025-06-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1508,5470
+2025-06-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1569,5423
+2025-06-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1493,5378
+2025-06-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1494,5333
+2025-06-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1633,5284
+2025-06-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1674,5234
+2025-06-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1551,5187
+2025-06-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1576,5140
+2025-06-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1513,5095
+2025-06-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1498,5050
+2025-06-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1754,4997
+2025-06-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1755,4945
+2025-06-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1788,4891
+2025-06-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1701,4840
+2025-06-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1531,4794
+2025-06-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1631,4745
+2025-06-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1576,4698
+2025-06-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1460,4654
+2025-06-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1675,4604
+2025-06-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1684,4553
+2025-06-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1536,4507
+2025-06-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1510,4462
+2025-07-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1480,4417
+2025-07-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1417,4375
+2025-07-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1758,4322
+2025-07-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1905,4265
+2025-07-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1434,4222
+2025-07-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1708,4171
+2025-07-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1393,4129
+2025-07-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1621,4080
+2025-07-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1593,4033
+2025-07-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1532,3987
+2025-07-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1795,3933
+2025-07-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1765,3880
+2025-07-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1579,3832
+2025-07-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1575,3785
+2025-07-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1602,3737
+2025-07-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1567,3690
+2025-07-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1745,3638
+2025-07-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1840,3583
+2025-07-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1465,3539
+2025-07-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1432,3496
+2025-07-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1319,3456
+2025-07-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1595,3408
+2025-07-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1779,3355
+2025-07-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1674,3305
+2025-07-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1680,3254
+2025-07-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1525,3209
+2025-07-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1764,3156
+2025-07-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1490,3111
+2025-07-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1422,3068
+2025-07-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1588,3021
+2025-07-31 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1775,2967
+2025-08-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1924,2910
+2025-08-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1682,2859
+2025-08-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1590,2811
+2025-08-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1458,2768
+2025-08-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1715,2716
+2025-08-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1567,2669
+2025-08-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1557,2623
+2025-08-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1841,2567
+2025-08-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1691,2517
+2025-08-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1661,2467
+2025-08-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1351,2426
+2025-08-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1466,2382
+2025-08-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1528,2336
+2025-08-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1796,2283
+2025-08-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1979,2223
+2025-08-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1423,2180
+2025-08-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1696,2130
+2025-08-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1416,2087
+2025-08-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1461,2043
+2025-08-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1565,1996
+2025-08-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1520,1951
+2025-08-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1736,1899
+2025-08-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1668,1849
+2025-08-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1663,1799
+2025-08-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1378,1757
+2025-08-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1440,1714
+2025-08-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1709,1663
+2025-08-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1561,1616
+2025-08-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1738,1564
+2025-08-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1703,1513
+2025-08-31 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1747,1460
+2025-09-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1130,1427
+2025-09-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1353,1386
+2025-09-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1264,1348
+2025-09-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1144,1314
+2025-09-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1357,1273
+2025-09-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1295,1234
+2025-09-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1178,1199
+2025-09-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1007,1169
+2025-09-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1173,1133
+2025-09-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1373,1092
+2025-09-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1313,1053
+2025-09-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1239,1016
+2025-09-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1166,981
+2025-09-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1200,945
+2025-09-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1079,912
+2025-09-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1198,876
+2025-09-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1374,835
+2025-09-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1134,801
+2025-09-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1466,757
+2025-09-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1243,720
+2025-09-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1098,687
+2025-09-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1095,654
+2025-09-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1152,620
+2025-09-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1177,584
+2025-09-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1252,547
+2025-09-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1419,504
+2025-09-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1386,462
+2025-09-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1270,424
+2025-09-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1135,390
+2025-09-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1178,355
+2025-10-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1362,314
+2025-10-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1350,274
+2025-10-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1533,228
+2025-10-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1368,187
+2025-10-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1229,150
+2025-10-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1032,119
+2025-10-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1139,85
+2025-10-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1180,49
+2025-10-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1348,9
+2025-10-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1486,5964
+2025-10-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1142,5930
+2025-10-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1384,5888
+2025-10-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1171,5853
+2025-10-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1354,5813
+2025-10-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1339,5772
+2025-10-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1371,5731
+2025-10-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1373,5690
+2025-10-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1172,5655
+2025-10-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1159,5620
+2025-10-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1201,5584
+2025-10-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1333,5544
+2025-10-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1397,5502
+2025-10-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1111,5469
+2025-10-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1403,5427
+2025-10-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1284,5388
+2025-10-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1127,5355
+2025-10-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1230,5318
+2025-10-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1286,5279
+2025-10-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1131,5245
+2025-10-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1373,5204
+2025-10-31 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1448,5161
+2025-11-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1144,5126
+2025-11-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1130,5092
+2025-11-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1189,5057
+2025-11-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1228,5020
+2025-11-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1131,4986
+2025-11-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1143,4952
+2025-11-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1383,4910
+2025-11-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1265,4872
+2025-11-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1252,4835
+2025-11-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1231,4798
+2025-11-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1327,4758
+2025-11-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1308,4719
+2025-11-13 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1389,4677
+2025-11-14 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1303,4638
+2025-11-15 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1241,4601
+2025-11-16 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1120,4567
+2025-11-17 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1221,4530
+2025-11-18 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1377,4489
+2025-11-19 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1209,4453
+2025-11-20 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1374,4412
+2025-11-21 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1519,4366
+2025-11-22 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1144,4332
+2025-11-23 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1192,4296
+2025-11-24 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1234,4259
+2025-11-25 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1362,4218
+2025-11-26 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1162,4183
+2025-11-27 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,1183,4148
+2025-11-28 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2568,4071
+2025-11-29 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2458,3997
+2025-11-30 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2248,3929
+2025-12-01 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2784,3846
+2025-12-02 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,3137,3752
+2025-12-03 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2666,3672
+2025-12-04 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2784,3588
+2025-12-05 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2896,3501
+2025-12-06 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2912,3414
+2025-12-07 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2987,3324
+2025-12-08 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2563,3248
+2025-12-09 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,3167,3153
+2025-12-10 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2994,3063
+2025-12-11 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,2703,2982
+2025-12-12 17:05:22.317510,Europe,Pol-Tech (Poland),Primary,3093,2889
+2024-12-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,680,2400
+2024-12-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,658,2400
+2024-12-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,709,2400
+2024-12-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,768,2400
+2024-12-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,762,2400
+2024-12-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,682,2400
+2024-12-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,726,2400
+2024-12-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,780,2400
+2024-12-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,739,2400
+2024-12-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,767,2400
+2024-12-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,683,2400
+2024-12-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,760,2400
+2024-12-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,702,2400
+2024-12-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,787,2400
+2024-12-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,694,2400
+2024-12-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,779,2400
+2024-12-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,657,2400
+2024-12-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,654,2400
+2024-12-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,772,2400
+2024-12-31 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,660,2400
+2025-01-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,668,2400
+2025-01-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,681,2400
+2025-01-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,738,2400
+2025-01-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,760,2400
+2025-01-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,777,2400
+2025-01-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,781,2400
+2025-01-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,708,2400
+2025-01-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,775,2400
+2025-01-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,717,2400
+2025-01-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,720,2400
+2025-01-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,692,2400
+2025-01-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,650,2400
+2025-01-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,683,2400
+2025-01-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,706,2400
+2025-01-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,685,2400
+2025-01-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,683,2400
+2025-01-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,694,2400
+2025-01-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,651,2400
+2025-01-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,655,2400
+2025-01-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,661,2400
+2025-01-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,770,2400
+2025-01-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,778,2400
+2025-01-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,708,2400
+2025-01-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,706,2400
+2025-01-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,771,2400
+2025-01-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,676,2400
+2025-01-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,658,2400
+2025-01-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,713,2400
+2025-01-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,651,2400
+2025-01-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,735,2400
+2025-01-31 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,700,2400
+2025-02-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,684,2400
+2025-02-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,773,2400
+2025-02-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,710,2400
+2025-02-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,673,2400
+2025-02-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,675,2400
+2025-02-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,662,2400
+2025-02-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,663,2400
+2025-02-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,654,2400
+2025-02-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,742,2400
+2025-02-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,786,2400
+2025-02-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,680,2400
+2025-02-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,757,2400
+2025-02-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,751,2400
+2025-02-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,786,2400
+2025-02-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,690,2400
+2025-02-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,688,2400
+2025-02-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,695,2400
+2025-02-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,672,2400
+2025-02-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,774,2400
+2025-02-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,777,2400
+2025-02-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,760,2400
+2025-02-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,754,2400
+2025-02-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,662,2400
+2025-02-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,676,2400
+2025-02-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,688,2400
+2025-02-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,785,2400
+2025-02-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,726,2400
+2025-02-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,672,2400
+2025-03-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,718,2400
+2025-03-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,670,2400
+2025-03-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,767,2400
+2025-03-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,689,2400
+2025-03-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,693,2400
+2025-03-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,654,2400
+2025-03-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,736,2400
+2025-03-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,713,2400
+2025-03-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,686,2400
+2025-03-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,712,2400
+2025-03-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,773,2400
+2025-03-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,711,2400
+2025-03-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,744,2400
+2025-03-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,671,2400
+2025-03-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,699,2400
+2025-03-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,666,2400
+2025-03-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,651,2400
+2025-03-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,713,2400
+2025-03-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,728,2400
+2025-03-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,742,2400
+2025-03-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,655,2400
+2025-03-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,708,2400
+2025-03-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,723,2400
+2025-03-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,741,2400
+2025-03-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,687,2400
+2025-03-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,735,2400
+2025-03-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,710,2400
+2025-03-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,754,2400
+2025-03-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,777,2400
+2025-03-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,750,2400
+2025-03-31 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,679,2400
+2025-04-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,730,2400
+2025-04-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,708,2400
+2025-04-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,727,2400
+2025-04-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,789,2400
+2025-04-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,788,2400
+2025-04-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,760,2400
+2025-04-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,789,2400
+2025-04-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,661,2400
+2025-04-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,667,2400
+2025-04-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,785,2400
+2025-04-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,754,2400
+2025-04-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,713,2400
+2025-04-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,725,2400
+2025-04-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,740,2400
+2025-04-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,779,2400
+2025-04-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,679,2400
+2025-04-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,669,2400
+2025-04-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,765,2400
+2025-04-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,768,2400
+2025-04-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,665,2400
+2025-04-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,680,2400
+2025-04-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,677,2400
+2025-04-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,661,2400
+2025-04-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,727,2400
+2025-04-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,711,2400
+2025-04-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,677,2400
+2025-04-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,738,2400
+2025-04-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,695,2400
+2025-04-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,745,2400
+2025-04-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,681,2400
+2025-05-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,696,2400
+2025-05-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,757,2400
+2025-05-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,770,2400
+2025-05-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,720,2400
+2025-05-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,719,2400
+2025-05-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,734,2400
+2025-05-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,688,2400
+2025-05-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,715,2400
+2025-05-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,790,2400
+2025-05-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,714,2400
+2025-05-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,663,2400
+2025-05-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,783,2400
+2025-05-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,712,2400
+2025-05-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,661,2400
+2025-05-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,782,2400
+2025-05-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,779,2400
+2025-05-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,725,2400
+2025-05-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,758,2400
+2025-05-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,680,2400
+2025-05-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,663,2400
+2025-05-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,706,2400
+2025-05-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,745,2400
+2025-05-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,735,2400
+2025-05-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,735,2400
+2025-05-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,696,2400
+2025-05-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,737,2400
+2025-05-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,773,2400
+2025-05-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,779,2400
+2025-05-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,695,2400
+2025-05-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,672,2400
+2025-05-31 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,755,2400
+2025-06-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,705,2400
+2025-06-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,759,2400
+2025-06-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,709,2400
+2025-06-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,677,2400
+2025-06-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,701,2400
+2025-06-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,700,2400
+2025-06-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,787,2400
+2025-06-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,734,2400
+2025-06-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,675,2400
+2025-06-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,783,2400
+2025-06-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,774,2400
+2025-06-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,658,2400
+2025-06-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,749,2400
+2025-06-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,733,2400
+2025-06-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,736,2400
+2025-06-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,711,2400
+2025-06-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,679,2400
+2025-06-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,657,2400
+2025-06-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,775,2400
+2025-06-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,737,2400
+2025-06-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,761,2400
+2025-06-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,677,2400
+2025-06-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,695,2400
+2025-06-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,767,2400
+2025-06-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,788,2400
+2025-06-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,791,2400
+2025-06-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,770,2400
+2025-06-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,741,2400
+2025-06-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,790,2400
+2025-06-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,778,2400
+2025-07-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,692,2400
+2025-07-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,736,2400
+2025-07-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,670,2400
+2025-07-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,675,2400
+2025-07-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,679,2400
+2025-07-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,689,2400
+2025-07-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,772,2400
+2025-07-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,768,2400
+2025-07-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,746,2400
+2025-07-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,703,2400
+2025-07-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,739,2400
+2025-07-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,690,2400
+2025-07-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,735,2400
+2025-07-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,717,2400
+2025-07-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,714,2400
+2025-07-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,787,2400
+2025-07-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,765,2400
+2025-07-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,784,2400
+2025-07-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,749,2400
+2025-07-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,744,2400
+2025-07-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,698,2400
+2025-07-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,713,2400
+2025-07-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,725,2400
+2025-07-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,696,2400
+2025-07-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,769,2400
+2025-07-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,759,2400
+2025-07-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,679,2400
+2025-07-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,784,2400
+2025-07-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,720,2400
+2025-07-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,699,2400
+2025-07-31 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,780,2400
+2025-08-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,771,2400
+2025-08-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,743,2400
+2025-08-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,669,2400
+2025-08-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,659,2400
+2025-08-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,732,2400
+2025-08-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,719,2400
+2025-08-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,731,2400
+2025-08-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,788,2400
+2025-08-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,748,2400
+2025-08-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,709,2400
+2025-08-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,667,2400
+2025-08-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,689,2400
+2025-08-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,733,2400
+2025-08-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,680,2400
+2025-08-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,791,2400
+2025-08-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,741,2400
+2025-08-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,718,2400
+2025-08-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,670,2400
+2025-08-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,680,2400
+2025-08-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,717,2400
+2025-08-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,673,2400
+2025-08-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,722,2400
+2025-08-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,654,2400
+2025-08-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,723,2400
+2025-08-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,656,2400
+2025-08-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,671,2400
+2025-08-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,661,2400
+2025-08-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,700,2400
+2025-08-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,737,2400
+2025-08-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,724,2400
+2025-08-31 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,791,2400
+2025-09-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,667,2400
+2025-09-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,770,2400
+2025-09-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,708,2400
+2025-09-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,731,2400
+2025-09-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,718,2400
+2025-09-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,711,2400
+2025-09-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,686,2400
+2025-09-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,768,2400
+2025-09-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,778,2400
+2025-09-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,674,2400
+2025-09-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,674,2400
+2025-09-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,678,2400
+2025-09-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,709,2400
+2025-09-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,710,2400
+2025-09-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,690,2400
+2025-09-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,687,2400
+2025-09-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,703,2400
+2025-09-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,741,2400
+2025-09-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,675,2400
+2025-09-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,681,2400
+2025-09-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,766,2400
+2025-09-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,760,2400
+2025-09-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,716,2400
+2025-09-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,730,2400
+2025-09-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,660,2400
+2025-09-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,757,2400
+2025-09-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,791,2400
+2025-09-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,774,2400
+2025-09-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,735,2400
+2025-09-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,700,2400
+2025-10-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,715,2400
+2025-10-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,723,2400
+2025-10-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,724,2400
+2025-10-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,736,2400
+2025-10-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,662,2400
+2025-10-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,666,2400
+2025-10-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,719,2400
+2025-10-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,783,2400
+2025-10-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,691,2400
+2025-10-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,788,2400
+2025-10-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,691,2400
+2025-10-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,749,2400
+2025-10-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,657,2400
+2025-10-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,711,2400
+2025-10-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,652,2400
+2025-10-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,764,2400
+2025-10-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,743,2400
+2025-10-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,775,2400
+2025-10-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,682,2400
+2025-10-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,650,2400
+2025-10-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,765,2400
+2025-10-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,763,2400
+2025-10-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,693,2400
+2025-10-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,766,2400
+2025-10-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,700,2400
+2025-10-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,694,2400
+2025-10-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,758,2400
+2025-10-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,753,2400
+2025-10-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,750,2400
+2025-10-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,737,2400
+2025-10-31 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,782,2400
+2025-11-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,679,2400
+2025-11-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,780,2400
+2025-11-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,774,2400
+2025-11-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,698,2400
+2025-11-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,691,2400
+2025-11-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,659,2400
+2025-11-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,754,2400
+2025-11-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,656,2400
+2025-11-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,772,2400
+2025-11-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,673,2400
+2025-11-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,713,2400
+2025-11-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,770,2400
+2025-11-13 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,369,2400
+2025-11-14 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,381,2400
+2025-11-15 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,393,2400
+2025-11-16 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,406,2400
+2025-11-17 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,410,2400
+2025-11-18 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,448,2400
+2025-11-19 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,416,2400
+2025-11-20 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,480,2400
+2025-11-21 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,500,2400
+2025-11-22 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,514,2400
+2025-11-23 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,491,2400
+2025-11-24 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,523,2400
+2025-11-25 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,505,2400
+2025-11-26 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,535,2400
+2025-11-27 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,556,2400
+2025-11-28 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,545,2400
+2025-11-29 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,586,2400
+2025-11-30 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,548,2400
+2025-12-01 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,595,2400
+2025-12-02 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,564,2400
+2025-12-03 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,653,2400
+2025-12-04 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,579,2400
+2025-12-05 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,647,2400
+2025-12-06 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,602,2400
+2025-12-07 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,625,2400
+2025-12-08 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,677,2400
+2025-12-09 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,717,2400
+2025-12-10 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,740,2400
+2025-12-11 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,731,2400
+2025-12-12 17:05:22.317510,Europe,Ankara Mfg (Turkey),Backup,661,2400
+2024-12-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3086,12407
+2024-12-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3602,12299
+2024-12-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3075,12207
+2024-12-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3602,12099
+2024-12-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2898,12012
+2024-12-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2932,11924
+2024-12-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3160,11829
+2024-12-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3563,11722
+2024-12-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3649,11612
+2024-12-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3487,11508
+2024-12-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3106,11415
+2024-12-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3140,11321
+2024-12-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3592,11213
+2024-12-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3598,11105
+2024-12-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3063,11013
+2024-12-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3270,10915
+2024-12-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3095,10822
+2024-12-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3429,10719
+2024-12-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2843,10634
+2024-12-31 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2915,10546
+2025-01-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2026,10486
+2025-01-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1919,10428
+2025-01-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2301,10359
+2025-01-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2023,10298
+2025-01-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2104,10235
+2025-01-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1756,10182
+2025-01-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2137,10118
+2025-01-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2077,10056
+2025-01-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2039,9995
+2025-01-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2604,9917
+2025-01-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1966,9858
+2025-01-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2230,9791
+2025-01-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2014,9730
+2025-01-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2282,9662
+2025-01-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2087,9599
+2025-01-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2085,9537
+2025-01-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2469,9463
+2025-01-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2113,9399
+2025-01-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2087,9337
+2025-01-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2102,9274
+2025-01-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1895,9217
+2025-01-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2307,9148
+2025-01-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2346,9077
+2025-01-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2187,9012
+2025-01-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1914,8954
+2025-01-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2037,8893
+2025-01-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1955,8834
+2025-01-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2290,8766
+2025-01-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2284,8697
+2025-01-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2399,8625
+2025-01-31 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2559,8549
+2025-02-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2132,8485
+2025-02-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2107,8421
+2025-02-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2012,8361
+2025-02-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2059,8299
+2025-02-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2332,8229
+2025-02-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2074,8167
+2025-02-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2387,8095
+2025-02-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2235,8028
+2025-02-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1987,7969
+2025-02-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1911,7911
+2025-02-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1938,7853
+2025-02-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2031,7792
+2025-02-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2003,7732
+2025-02-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2291,7664
+2025-02-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,1921,7606
+2025-02-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2146,7542
+2025-02-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2009,7481
+2025-02-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2260,7413
+2025-02-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2400,7341
+2025-02-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2320,7272
+2025-02-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2496,7197
+2025-02-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2083,7135
+2025-02-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2066,7073
+2025-02-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2148,7008
+2025-02-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2310,6939
+2025-02-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2403,6867
+2025-02-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2117,6803
+2025-02-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2151,6739
+2025-03-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2804,6655
+2025-03-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2708,6573
+2025-03-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2068,6511
+2025-03-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2449,6438
+2025-03-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2672,6358
+2025-03-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2722,6276
+2025-03-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3136,6182
+2025-03-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2314,6112
+2025-03-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2749,6030
+2025-03-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2253,5962
+2025-03-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2720,5881
+2025-03-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2461,5807
+2025-03-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2704,5726
+2025-03-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2825,5641
+2025-03-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2662,5561
+2025-03-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2775,5478
+2025-03-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2092,5415
+2025-03-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2802,5331
+2025-03-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2764,5248
+2025-03-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2576,5171
+2025-03-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2885,5084
+2025-03-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2497,5010
+2025-03-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2265,4942
+2025-03-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2164,4877
+2025-03-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2754,4794
+2025-03-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2493,4719
+2025-03-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2349,4649
+2025-03-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2602,4571
+2025-03-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2451,4497
+2025-03-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2332,4427
+2025-03-31 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2534,4351
+2025-04-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2566,4274
+2025-04-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2344,4204
+2025-04-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2731,4122
+2025-04-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2740,4040
+2025-04-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2373,3969
+2025-04-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2442,3895
+2025-04-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2272,3827
+2025-04-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2285,3759
+2025-04-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2623,3680
+2025-04-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2794,3596
+2025-04-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2948,3508
+2025-04-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2734,3426
+2025-04-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2387,3354
+2025-04-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2548,3278
+2025-04-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2396,3206
+2025-04-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2480,3131
+2025-04-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2599,3053
+2025-04-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2878,2967
+2025-04-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2780,2884
+2025-04-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2414,2811
+2025-04-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2576,2734
+2025-04-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2394,2662
+2025-04-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2649,2583
+2025-04-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2721,2501
+2025-04-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2962,2412
+2025-04-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2761,2329
+2025-04-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2588,2252
+2025-04-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2460,2178
+2025-04-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2514,2102
+2025-04-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2775,2019
+2025-05-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2814,1935
+2025-05-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2583,1857
+2025-05-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2592,1780
+2025-05-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2706,1698
+2025-05-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2189,1633
+2025-05-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2515,1557
+2025-05-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2289,1489
+2025-05-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2513,1413
+2025-05-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3037,1322
+2025-05-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2593,1244
+2025-05-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2571,1167
+2025-05-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2486,1093
+2025-05-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2534,1017
+2025-05-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2559,940
+2025-05-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2890,853
+2025-05-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2551,777
+2025-05-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2520,701
+2025-05-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2370,630
+2025-05-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2393,558
+2025-05-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2835,473
+2025-05-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2488,398
+2025-05-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2644,319
+2025-05-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3158,224
+2025-05-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2389,153
+2025-05-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2593,75
+2025-05-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2357,4
+2025-05-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2332,12434
+2025-05-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2477,12360
+2025-05-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2614,12281
+2025-05-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3000,12191
+2025-05-31 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2898,12104
+2025-06-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2626,12026
+2025-06-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2121,11962
+2025-06-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2379,11891
+2025-06-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2734,11809
+2025-06-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2398,11737
+2025-06-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2591,11659
+2025-06-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2492,11584
+2025-06-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2786,11501
+2025-06-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2256,11433
+2025-06-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2328,11363
+2025-06-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2794,11279
+2025-06-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2750,11197
+2025-06-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2525,11121
+2025-06-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2331,11051
+2025-06-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2821,10967
+2025-06-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2277,10898
+2025-06-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2533,10822
+2025-06-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2870,10736
+2025-06-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2347,10666
+2025-06-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2994,10576
+2025-06-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2637,10497
+2025-06-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2486,10422
+2025-06-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2276,10354
+2025-06-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2631,10275
+2025-06-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2537,10199
+2025-06-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2315,10129
+2025-06-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2867,10043
+2025-06-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2666,9963
+2025-06-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2863,9878
+2025-06-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2328,9808
+2025-07-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2687,9727
+2025-07-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2853,9642
+2025-07-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2317,9572
+2025-07-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3074,9480
+2025-07-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2890,9393
+2025-07-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2800,9309
+2025-07-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2311,9240
+2025-07-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2625,9161
+2025-07-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2621,9082
+2025-07-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2615,9004
+2025-07-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2670,8924
+2025-07-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2926,8836
+2025-07-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2345,8766
+2025-07-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2312,8696
+2025-07-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2554,8620
+2025-07-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2336,8550
+2025-07-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2879,8463
+2025-07-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2908,8376
+2025-07-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2766,8293
+2025-07-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2922,8205
+2025-07-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2242,8138
+2025-07-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2828,8053
+2025-07-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2516,7978
+2025-07-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2648,7898
+2025-07-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2601,7820
+2025-07-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2381,7749
+2025-07-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2590,7671
+2025-07-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2362,7600
+2025-07-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2758,7518
+2025-07-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2904,7430
+2025-07-31 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2545,7354
+2025-08-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2637,7275
+2025-08-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2314,7206
+2025-08-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2771,7122
+2025-08-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2259,7055
+2025-08-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2679,6974
+2025-08-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2795,6890
+2025-08-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2753,6808
+2025-08-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3005,6718
+2025-08-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2625,6639
+2025-08-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2693,6558
+2025-08-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2607,6480
+2025-08-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2440,6407
+2025-08-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2894,6320
+2025-08-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2503,6245
+2025-08-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2797,6161
+2025-08-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2826,6076
+2025-08-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2741,5994
+2025-08-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2090,5931
+2025-08-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2430,5858
+2025-08-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2925,5771
+2025-08-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2765,5688
+2025-08-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2989,5598
+2025-08-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2950,5509
+2025-08-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2938,5421
+2025-08-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2586,5344
+2025-08-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2471,5270
+2025-08-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2919,5182
+2025-08-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2468,5108
+2025-08-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2605,5030
+2025-08-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2396,4958
+2025-08-31 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2600,4880
+2025-09-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2115,4817
+2025-09-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2469,4742
+2025-09-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2697,4662
+2025-09-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2355,4591
+2025-09-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2657,4511
+2025-09-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2620,4433
+2025-09-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2506,4357
+2025-09-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2422,4285
+2025-09-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2583,4207
+2025-09-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2831,4122
+2025-09-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2643,4043
+2025-09-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2575,3966
+2025-09-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2660,3886
+2025-09-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2811,3802
+2025-09-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2511,3726
+2025-09-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2921,3639
+2025-09-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2728,3557
+2025-09-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2572,3480
+2025-09-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3042,3388
+2025-09-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2959,3300
+2025-09-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2818,3215
+2025-09-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2215,3149
+2025-09-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2887,3062
+2025-09-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2779,2979
+2025-09-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2513,2903
+2025-09-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2699,2822
+2025-09-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2827,2738
+2025-09-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2951,2649
+2025-09-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2266,2581
+2025-09-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2877,2495
+2025-10-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2550,2418
+2025-10-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2733,2336
+2025-10-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3002,2246
+2025-10-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2866,2160
+2025-10-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2521,2085
+2025-10-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2121,2021
+2025-10-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2696,1940
+2025-10-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2491,1865
+2025-10-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2476,1791
+2025-10-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3104,1698
+2025-10-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2601,1620
+2025-10-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2590,1542
+2025-10-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2450,1469
+2025-10-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2527,1393
+2025-10-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2520,1317
+2025-10-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2834,1232
+2025-10-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2910,1145
+2025-10-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2687,1064
+2025-10-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2971,975
+2025-10-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2444,902
+2025-10-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2384,830
+2025-10-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2426,758
+2025-10-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2360,687
+2025-10-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2662,607
+2025-10-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2465,533
+2025-10-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2686,452
+2025-10-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2203,386
+2025-10-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2483,312
+2025-10-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2951,223
+2025-10-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2569,146
+2025-10-31 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2644,67
+2025-11-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3283,12468
+2025-11-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3097,12376
+2025-11-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3171,12280
+2025-11-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3566,12173
+2025-11-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3603,12065
+2025-11-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3789,11952
+2025-11-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,4284,11823
+2025-11-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3613,11715
+2025-11-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3777,11601
+2025-11-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2816,11517
+2025-11-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3100,11424
+2025-11-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3408,11322
+2025-11-13 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3076,11229
+2025-11-14 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3788,11116
+2025-11-15 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3245,11018
+2025-11-16 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3472,10914
+2025-11-17 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,2890,10828
+2025-11-18 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3116,10734
+2025-11-19 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3463,10630
+2025-11-20 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3609,10522
+2025-11-21 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3762,10409
+2025-11-22 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3519,10304
+2025-11-23 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3079,10211
+2025-11-24 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3304,10112
+2025-11-25 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3720,10000
+2025-11-26 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3234,9903
+2025-11-27 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3082,9811
+2025-11-28 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,4244,9684
+2025-11-29 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3692,9573
+2025-11-30 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3455,9469
+2025-12-01 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3190,9374
+2025-12-02 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3289,9275
+2025-12-03 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3600,9167
+2025-12-04 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3641,9058
+2025-12-05 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,4287,8929
+2025-12-06 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3482,8825
+2025-12-07 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3218,8728
+2025-12-08 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3502,8623
+2025-12-09 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3808,8509
+2025-12-10 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3099,8416
+2025-12-11 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3117,8322
+2025-12-12 17:05:22.317510,North America,Mexico Assembly (Monterrey),Primary,3415,8220
+2024-12-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2024-12-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2024-12-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2024-12-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,101,5000
+2024-12-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,146,5000
+2024-12-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,101,5000
+2024-12-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,116,5000
+2024-12-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2024-12-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,139,5000
+2024-12-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,140,5000
+2024-12-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,142,5000
+2024-12-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2024-12-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,104,5000
+2024-12-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,134,5000
+2024-12-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2024-12-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,147,5000
+2024-12-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2024-12-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,124,5000
+2024-12-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,124,5000
+2024-12-31 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-01-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,119,5000
+2025-01-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-01-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,113,5000
+2025-01-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-01-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,140,5000
+2025-01-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,134,5000
+2025-01-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,126,5000
+2025-01-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,102,5000
+2025-01-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-01-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-01-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,133,5000
+2025-01-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-01-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,125,5000
+2025-01-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,143,5000
+2025-01-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-01-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-01-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,104,5000
+2025-01-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,141,5000
+2025-01-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,115,5000
+2025-01-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-01-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,140,5000
+2025-01-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-01-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,129,5000
+2025-01-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-01-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2025-01-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,149,5000
+2025-01-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,125,5000
+2025-01-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,145,5000
+2025-01-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-01-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-01-31 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-02-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-02-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-02-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-02-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,114,5000
+2025-02-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,101,5000
+2025-02-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,143,5000
+2025-02-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,139,5000
+2025-02-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-02-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-02-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-02-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-02-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,144,5000
+2025-02-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,133,5000
+2025-02-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-02-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-02-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-02-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,106,5000
+2025-02-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,108,5000
+2025-02-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-02-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,149,5000
+2025-02-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-02-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-02-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,130,5000
+2025-02-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,121,5000
+2025-02-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,141,5000
+2025-02-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,108,5000
+2025-02-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,139,5000
+2025-02-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,132,5000
+2025-03-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-03-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-03-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-03-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-03-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,141,5000
+2025-03-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-03-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-03-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,119,5000
+2025-03-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,112,5000
+2025-03-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-03-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,126,5000
+2025-03-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-03-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,115,5000
+2025-03-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-03-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,113,5000
+2025-03-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,112,5000
+2025-03-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-03-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,106,5000
+2025-03-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,107,5000
+2025-03-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000
+2025-03-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,129,5000
+2025-03-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,145,5000
+2025-03-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2025-03-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,111,5000
+2025-03-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,137,5000
+2025-03-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,113,5000
+2025-03-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2025-03-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,133,5000
+2025-03-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,119,5000
+2025-03-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-03-31 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,100,5000
+2025-04-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,124,5000
+2025-04-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-04-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,102,5000
+2025-04-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,116,5000
+2025-04-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,144,5000
+2025-04-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2025-04-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000
+2025-04-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2025-04-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,132,5000
+2025-04-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-04-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-04-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-04-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-04-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,146,5000
+2025-04-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,126,5000
+2025-04-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,143,5000
+2025-04-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-04-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-04-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-04-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-04-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000
+2025-04-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,132,5000
+2025-04-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,114,5000
+2025-04-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000
+2025-04-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,139,5000
+2025-04-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,126,5000
+2025-04-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,100,5000
+2025-04-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-04-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-04-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,116,5000
+2025-05-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-05-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-05-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,104,5000
+2025-05-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,124,5000
+2025-05-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,111,5000
+2025-05-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-05-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,133,5000
+2025-05-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-05-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,119,5000
+2025-05-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-05-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-05-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,106,5000
+2025-05-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,107,5000
+2025-05-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,107,5000
+2025-05-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,115,5000
+2025-05-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2025-05-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-05-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-05-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,147,5000
+2025-05-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-05-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-05-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,142,5000
+2025-05-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000
+2025-05-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-05-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,140,5000
+2025-05-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,130,5000
+2025-05-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-05-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,106,5000
+2025-05-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-05-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2025-05-31 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,146,5000
+2025-06-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,114,5000
+2025-06-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,126,5000
+2025-06-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,102,5000
+2025-06-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,134,5000
+2025-06-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,111,5000
+2025-06-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,106,5000
+2025-06-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-06-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,137,5000
+2025-06-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,134,5000
+2025-06-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-06-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2025-06-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,114,5000
+2025-06-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-06-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,104,5000
+2025-06-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2025-06-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,106,5000
+2025-06-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,108,5000
+2025-06-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,126,5000
+2025-06-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,111,5000
+2025-06-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,104,5000
+2025-06-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,100,5000
+2025-06-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,114,5000
+2025-06-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2025-06-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,107,5000
+2025-06-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-06-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-06-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-06-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,142,5000
+2025-06-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,108,5000
+2025-06-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-07-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000
+2025-07-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,140,5000
+2025-07-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,115,5000
+2025-07-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,121,5000
+2025-07-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,126,5000
+2025-07-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,121,5000
+2025-07-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,113,5000
+2025-07-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,111,5000
+2025-07-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,130,5000
+2025-07-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,105,5000
+2025-07-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,144,5000
+2025-07-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-07-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,149,5000
+2025-07-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,115,5000
+2025-07-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,108,5000
+2025-07-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-07-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,133,5000
+2025-07-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,116,5000
+2025-07-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-07-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,143,5000
+2025-07-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,141,5000
+2025-07-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,137,5000
+2025-07-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,101,5000
+2025-07-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,107,5000
+2025-07-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,101,5000
+2025-07-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-07-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,116,5000
+2025-07-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,100,5000
+2025-07-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,119,5000
+2025-07-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,129,5000
+2025-07-31 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,121,5000
+2025-08-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,143,5000
+2025-08-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,108,5000
+2025-08-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,117,5000
+2025-08-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,113,5000
+2025-08-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,146,5000
+2025-08-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-08-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-08-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,106,5000
+2025-08-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,137,5000
+2025-08-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,108,5000
+2025-08-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,119,5000
+2025-08-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,119,5000
+2025-08-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,142,5000
+2025-08-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-08-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,147,5000
+2025-08-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,115,5000
+2025-08-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,100,5000
+2025-08-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,101,5000
+2025-08-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,100,5000
+2025-08-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-08-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,145,5000
+2025-08-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-08-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2025-08-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,139,5000
+2025-08-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-08-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,107,5000
+2025-08-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-08-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-08-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,134,5000
+2025-08-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-08-31 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-09-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,149,5000
+2025-09-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,111,5000
+2025-09-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,114,5000
+2025-09-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-09-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-09-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,139,5000
+2025-09-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,146,5000
+2025-09-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-09-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,141,5000
+2025-09-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2025-09-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-09-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,133,5000
+2025-09-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,113,5000
+2025-09-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,105,5000
+2025-09-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,111,5000
+2025-09-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,104,5000
+2025-09-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,146,5000
+2025-09-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,120,5000
+2025-09-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,145,5000
+2025-09-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2025-09-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,143,5000
+2025-09-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,147,5000
+2025-09-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-09-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-09-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-09-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,113,5000
+2025-09-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,107,5000
+2025-09-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,125,5000
+2025-09-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,112,5000
+2025-09-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,147,5000
+2025-10-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,118,5000
+2025-10-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-10-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,145,5000
+2025-10-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-10-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,128,5000
+2025-10-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-10-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000
+2025-10-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,116,5000
+2025-10-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,139,5000
+2025-10-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,129,5000
+2025-10-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-10-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,113,5000
+2025-10-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,132,5000
+2025-10-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,121,5000
+2025-10-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-10-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-10-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-10-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-10-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,132,5000
+2025-10-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,145,5000
+2025-10-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,123,5000
+2025-10-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,106,5000
+2025-10-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-10-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-10-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,137,5000
+2025-10-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,136,5000
+2025-10-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,130,5000
+2025-10-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,145,5000
+2025-10-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,149,5000
+2025-10-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,107,5000
+2025-10-31 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,101,5000
+2025-11-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,119,5000
+2025-11-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,137,5000
+2025-11-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-11-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,122,5000
+2025-11-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,130,5000
+2025-11-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,108,5000
+2025-11-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,126,5000
+2025-11-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,115,5000
+2025-11-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-11-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-11-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,146,5000
+2025-11-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-11-13 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,132,5000
+2025-11-14 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,139,5000
+2025-11-15 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,115,5000
+2025-11-16 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,100,5000
+2025-11-17 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,111,5000
+2025-11-18 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,134,5000
+2025-11-19 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,149,5000
+2025-11-20 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-11-21 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,100,5000
+2025-11-22 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,124,5000
+2025-11-23 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,134,5000
+2025-11-24 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-11-25 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,140,5000
+2025-11-26 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000
+2025-11-27 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,102,5000
+2025-11-28 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,144,5000
+2025-11-29 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,103,5000
+2025-11-30 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,109,5000
+2025-12-01 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-12-02 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,104,5000
+2025-12-03 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,110,5000
+2025-12-04 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,134,5000
+2025-12-05 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,135,5000
+2025-12-06 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,102,5000
+2025-12-07 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,101,5000
+2025-12-08 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,148,5000
+2025-12-09 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,102,5000
+2025-12-10 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,131,5000
+2025-12-11 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,127,5000
+2025-12-12 17:05:22.317510,North America,Shenzhen Vapes (China),Backup,138,5000

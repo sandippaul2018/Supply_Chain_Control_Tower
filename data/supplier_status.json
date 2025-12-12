@@ -1,0 +1,10 @@
+{
+    "primary_supplier": "Pol-Tech (Poland)",
+    "backup_supplier": "Ankara Mfg (Turkey)",
+    "contract_terms": "Standard Incoterms 2020",
+    "current_status": "Force Majeure",
+    "risk_level": "High",
+    "last_audit": "2025-11-27",
+    "demand_multiplier": 1.73,
+    "spike_magnitude": "+73.0%"
+}

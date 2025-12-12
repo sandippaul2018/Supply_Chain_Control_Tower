@@ -1,0 +1,7 @@
+{
+  "sku": "SKU-001",
+  "region": "Region-A",
+  "trained_at": "2025-12-11T19:01:52.435979",
+  "model_type": "Prophet",
+  "training_samples": 730
+}

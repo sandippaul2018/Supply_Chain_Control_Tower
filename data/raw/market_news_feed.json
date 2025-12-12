@@ -1,0 +1,66 @@
+[
+  {
+    "date": "2025-11-26",
+    "source": "Reuters UK",
+    "headline": "Juul-X Initiates Voluntary Recall of Menthol Pods Across UK Market",
+    "summary": "Competitor Juul-X has recalled 2.3 million menthol pod units following battery safety concerns. UK retailers report immediate stockouts. Industry analysts expect Vuse and Glo to capture displaced demand.",
+    "relevance": "HIGH",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2025-11-28",
+    "source": "Financial Times",
+    "headline": "BAT Vaping Products See Surge in UK Market Share Following Juul Recall",
+    "summary": "British American Tobacco reports 40% spike in Vuse Alto sales as consumers switch from recalled Juul products. Southampton distribution hub working overtime to meet demand.",
+    "relevance": "HIGH",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2025-12-06",
+    "source": "Supply Chain Digest",
+    "headline": "Polish Chemical Plant Shutdown Disrupts European Nicotine Supply",
+    "summary": "Sigma-Aldrich facility in Poznań shut down by regulators after reactor malfunction. Plant supplies 30% of European pharmaceutical-grade nicotine. Lead suppliers expect 3-week outage minimum.",
+    "relevance": "HIGH",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2025-12-08",
+    "source": "Global Trade Magazine",
+    "headline": "Turkish Tobacco Suppliers Ramp Up Air Freight to EU Amid Poland Outage",
+    "summary": "Anatolian Leaf Corp and other Turkish manufacturers capitalize on Polish supply disruption, offering expedited shipping to European clients at premium rates.",
+    "relevance": "MEDIUM",
+    "impact": "NEUTRAL"
+  },
+  {
+    "date": "2025-12-02",
+    "source": "Bloomberg",
+    "headline": "UK Vaping Market Projected to Grow 12% in 2025",
+    "summary": "Market research firm predicts continued growth in reduced-risk products as traditional cigarette sales decline.",
+    "relevance": "LOW",
+    "impact": "NEUTRAL"
+  },
+  {
+    "date": "2025-12-04",
+    "source": "The Guardian",
+    "headline": "UK Government Proposes Stricter Vaping Regulations for Youth Protection",
+    "summary": "New legislation would ban disposable vapes and restrict flavored pod advertising near schools.",
+    "relevance": "MEDIUM",
+    "impact": "NEGATIVE"
+  },
+  {
+    "date": "2025-12-09",
+    "source": "Tobacco Reporter",
+    "headline": "BAT Announces Q4 2024 Results: Strong Performance in Next-Gen Products",
+    "summary": "British American Tobacco reports 18% revenue growth in heated tobacco and vaping categories.",
+    "relevance": "LOW",
+    "impact": "POSITIVE"
+  },
+  {
+    "date": "2025-12-11",
+    "source": "Industry Today",
+    "headline": "Vietnam Manufacturing Sector Expands Capacity for Vaping Components",
+    "summary": "Southeast Asian suppliers invest in automation to compete with European manufacturers on cost and quality.",
+    "relevance": "LOW",
+    "impact": "NEUTRAL"
+  }
+]

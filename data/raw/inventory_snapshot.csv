@@ -1,0 +1,6 @@
+sku_id,product_name,warehouse,current_stock,reorder_point,safety_stock,status,days_of_supply,last_restock_date
+BAT-VUSE-001,Vuse Alto - Menthol Pods,Southampton-Main,4200,8500,6000,CRITICAL,3.5,2025-11-24
+BAT-VUSE-002,Vuse Alto - Tobacco Pods,Southampton-Main,12400,7000,5000,NORMAL,18.0,2025-11-30
+BAT-VUSE-003,Vuse Alto - Berry Pods,Southampton-Main,9800,6500,4500,NORMAL,16.0,2025-12-02
+BAT-GLOW-001,Glo Hyper+ Device,Southampton-Main,6700,4000,3000,NORMAL,21.0,2025-11-27
+BAT-GLOW-002,Glo Hyper Sticks - Rich,Southampton-Main,8900,5500,4000,NORMAL,17.0,2025-12-03

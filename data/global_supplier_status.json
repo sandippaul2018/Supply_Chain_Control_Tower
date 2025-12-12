@@ -1,0 +1,57 @@
+{
+    "generated_timestamp": "2025-12-12T17:05:22.357229",
+    "scenario": {
+        "spike_region": "Europe",
+        "spike_magnitude": 1.73,
+        "spike_percentage": 73.0,
+        "impacted_supplier": "Pol-Tech (Poland)"
+    },
+    "suppliers": {
+        "Pol-Tech (Poland)": {
+            "Region": "Europe",
+            "Type": "Primary",
+            "Status": "Force Majeure",
+            "Risk_Level": "Critical",
+            "Base_Volume": 1200,
+            "Current_Capacity": 0,
+            "Lead_Time_Days": 7,
+            "Cost_Per_Unit_USD": 2.45
+        },
+        "Ankara Mfg (Turkey)": {
+            "Region": "Europe",
+            "Type": "Backup",
+            "Status": "Activated",
+            "Risk_Level": "Low",
+            "Base_Volume": 720,
+            "Current_Capacity": 720,
+            "Lead_Time_Days": 5,
+            "Cost_Per_Unit_USD": 2.82
+        },
+        "Mexico Assembly (Monterrey)": {
+            "Region": "North America",
+            "Type": "Primary",
+            "Status": "Normal",
+            "Risk_Level": "Low",
+            "Base_Volume": 2500,
+            "Current_Capacity": 2500,
+            "Lead_Time_Days": 5,
+            "Cost_Per_Unit_USD": 3.2
+        },
+        "Shenzhen Vapes (China)": {
+            "Region": "North America",
+            "Type": "Backup",
+            "Status": "Standby",
+            "Risk_Level": "Low",
+            "Base_Volume": 125,
+            "Current_Capacity": 125,
+            "Lead_Time_Days": 38,
+            "Cost_Per_Unit_USD": 2.1
+        }
+    },
+    "summary": {
+        "total_suppliers": 4,
+        "critical_suppliers": 1,
+        "activated_backups": 1,
+        "regions_covered": 2
+    }
+}
