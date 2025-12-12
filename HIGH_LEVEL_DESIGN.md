@@ -4,7 +4,7 @@
 **Version:** 2.0  
 **Date:** December 12, 2025  
 **Status:** Production-Ready  
-**Author:** Supply Chain Innovation Lab  
+**Author:** Sandip Paul  
 
 ---
 
@@ -1329,5 +1329,5 @@ mypy==1.4.0                # Type checking
 **Document Version:** 2.0  
 **Last Updated:** December 12, 2025  
 **Next Review:** March 1, 2026  
-**Owner:** Supply Chain Innovation Lab  
+**Owner:** Sandip Paul  
 **Approvers:** CTO, Head of Supply Chain, Head of Data Science

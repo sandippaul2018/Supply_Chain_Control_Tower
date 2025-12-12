@@ -8,7 +8,7 @@ Purpose: Multi-agent system for crisis management and procurement decisions
 This version simulates AI agent behavior WITHOUT requiring OpenAI API credits.
 Perfect for demos, testing, and presentations.
 
-Author: AI Architecture Team
+Author: Sandip Paul
 Date: December 2025
 """
 

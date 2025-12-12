@@ -9,7 +9,7 @@ Crisis Elements (Configurable):
 - Primary supplier status (configurable via supplier_status parameter)
 - Force Majeure event requiring alternative procurement
 
-Author: Data Engineering Team
+Author: Sandip Paul
 Date: December 2025
 """
 

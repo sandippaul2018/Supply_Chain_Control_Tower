@@ -10,7 +10,7 @@ This module creates realistic logistics scenarios including:
 - ETA calculations
 - Shipment status tracking
 
-Author: Data Generation Team
+Author: Sandip Paul
 Date: December 2025
 Version: 1.0
 """

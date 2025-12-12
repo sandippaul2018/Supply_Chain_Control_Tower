@@ -10,7 +10,7 @@ Features:
 - MLOps monitor (model health and drift detection)
 - Simulation Lab (interactive scenario generation)
 
-Author: Frontend Team
+Author: Sandip Paul
 Date: December 2025
 Version: 2.0 (Refactored with Simulation Lab)
 """

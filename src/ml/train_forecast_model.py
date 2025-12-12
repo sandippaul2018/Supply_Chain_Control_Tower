@@ -10,7 +10,7 @@ Features:
 - Model persistence and forecast artifacts
 - Visualization with drift highlighting
 
-Author: ML Engineering Team
+Author: Sandip Paul
 Date: December 2025
 """
 

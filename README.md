@@ -506,7 +506,7 @@ Get-Process | Where-Object {$_.ProcessName -like "*streamlit*"} | Stop-Process -
 **Project:** Intelligent Supply Chain Control Tower  
 **Version:** 1.0.0 (Production-Ready Prototype)  
 **Created:** December 2025  
-**Author:** Supply Chain Innovation Lab  
+**Author:** Sandip Paul  
 
 **Technology Partners:**
 - OpenAI (GPT-4, Embeddings)
